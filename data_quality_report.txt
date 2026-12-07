@@ -1,0 +1,51 @@
+
+SWYNEX TECHNOLOGIES
+DATA ANALYTICS INTERNSHIP
+TASK 1 - DATA QUALITY REPORT
+
+1. DATASET OVERVIEW
+Original Records: 525
+Total Columns: 8
+
+2. DUPLICATE REMOVAL
+Original Records: 525
+Duplicate Records Removed: 25
+Records After Deduplication: 500
+
+3. DATA QUALITY ISSUES
+Invalid Dates: 10
+Missing Unit Prices: 8
+
+4. RECORD CLASSIFICATION
+Accepted Records: 483
+Quarantine Records: 17
+
+5. DATA CLEANING OPERATIONS
+- Removed duplicate records.
+- Identified invalid dates.
+- Identified missing unit prices.
+- Separated invalid records into quarantine.
+- Normalized category values.
+- Calculated sales amount.
+- Excluded returned orders from sales amount.
+
+6. DATA VALIDATION
+Missing Values: 0
+Negative Quantity Records: 0
+Invalid Unit Price Records: 0
+Invalid Unit Cost Records: 0
+Invalid Returned Values: 0
+
+7. VALIDATION TEST CASES
+T01 - Normal Input: PASS
+T02 - Missing Input: PASS
+T03 - Constraint Violation: PASS
+
+8. OUTPUT FILES
+accepted_records.csv
+quarantine_records.csv
+step1_deduplicated.csv
+
+CONCLUSION
+Data cleaning and validation operations completed.
+Accepted and quarantine records were saved separately.
