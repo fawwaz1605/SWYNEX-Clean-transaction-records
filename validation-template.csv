@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Accepted,Accepted,PASS,Valid records found in accepted_records.csv
+T02,Missing or empty input,Quarantined,Quarantined,PASS,Missing unit_price records found in quarantine_records.csv
+T03,Constraint violation,Rejected,Rejected,PASS,Negative quantity (-5) rejected by validation check
